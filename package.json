@@ -1,9 +1,11 @@
 {
   "name": "scripttube",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "private": true,
-  "description": "Descargador multimedia de escritorio independiente",
-  "author": "ScriptTube",
+  "description": "Descarga videos y audios de YouTube, TikTok e Instagram en tu equipo",
+  "author": "Dinamq",
+  "license": "MIT",
+  "homepage": "https://github.com/Dinamq/ScriptTube",
   "main": "electron/main.cjs",
   "scripts": {
     "dev": "vite build && electron .",
@@ -43,7 +45,8 @@
       }
     ],
     "win": {
-      "target": "nsis"
+      "target": "nsis",
+      "artifactName": "ScriptTube-Setup.${ext}"
     },
     "nsis": {
       "oneClick": false,
