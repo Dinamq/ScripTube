@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>ScriptTube · Carátula de casete</title>
+<link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+  :root { --card:#fbfbf7; --ink:#151515; --pen:#1f3fb5; --pencil:#686e75; --red:#d6221c; --rule:#c9d3ea; }
+  * { box-sizing:border-box; margin:0; }
+  body { width:1440px; height:900px; overflow:hidden; background:var(--card); color:var(--ink); font:15px/1.4 'Albert Sans','Segoe UI',sans-serif; }
+  header { height:84px; display:grid; grid-template-columns:260px 1fr auto; align-items:center; gap:28px; padding:0 40px; border-bottom:10px solid var(--red); }
+  .brand { font-weight:800; font-size:30px; letter-spacing:-.02em; }
+  .link { display:flex; height:48px; border:2px solid var(--ink); border-radius:24px; overflow:hidden; }
+  .link span { flex:1; padding:0 20px; line-height:44px; color:#6a6f76; }
+  .link b { background:var(--ink); color:var(--card); padding:0 28px; line-height:44px; }
+  .tabs { display:flex; gap:22px; font-weight:700; }
+  .tabs u { text-decoration:none; border-bottom:3px solid var(--ink); padding-bottom:4px; }
+  .tabs span { color:#6a6f76; font-weight:500; }
+  .next { margin:26px 40px 0; display:grid; grid-template-columns:148px 1fr auto auto auto; gap:18px; align-items:center;
+          padding:16px 18px; border:2px solid var(--ink); border-radius:6px; }
+  .next i { height:82px; background:#2e3a55; border-radius:3px; }
+  .next b { font-size:22px; display:block; color:var(--pen); }
+  .seg { display:flex; border:2px solid var(--ink); border-radius:6px; overflow:hidden; font-weight:700; }
+  .seg span { padding:10px 18px; } .seg .on { background:var(--ink); color:var(--card); }
+  .sel { border:2px solid var(--ink); border-radius:6px; padding:10px 16px; font-weight:700; }
+  .go { background:var(--red); color:#fff; font-weight:800; font-size:18px; padding:13px 26px; border-radius:6px; }
+  main { display:grid; grid-template-columns:1fr 1fr; gap:48px; padding:30px 40px; }
+  .side h2 { display:flex; align-items:baseline; justify-content:space-between; font-size:34px; font-weight:800; letter-spacing:-.02em;
+             border-bottom:3px solid var(--ink); padding-bottom:8px; }
+  .side h2 span { font-size:15px; font-weight:500; letter-spacing:0; font-variant-numeric:tabular-nums; }
+  .trk { display:grid; grid-template-columns:34px 1fr 96px 64px; align-items:center; height:62px; border-bottom:1.5px solid var(--rule); gap:10px; }
+  .n { color:#6a6f76; font-variant-numeric:tabular-nums; }
+  .trk b { color:var(--pen); font-size:18px; font-weight:500; display:block; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .trk small { color:#6a6f76; font-size:13px; }
+  .s { font-size:13.5px; font-weight:700; text-align:right; }
+  .t { text-align:right; font-variant-numeric:tabular-nums; font-size:18px; }
+  .pend b { color:var(--pencil); } .bad b { color:var(--red); text-decoration:line-through; }
+  .run { position:relative; } .run::after { content:""; position:absolute; left:44px; bottom:-1.5px; width:38%; height:4px; background:var(--pen); }
+  .tot { display:flex; justify-content:space-between; padding-top:12px; font-weight:700; font-variant-numeric:tabular-nums; }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">ScriptTube</div>
+  <div class="link"><span>Pega aquí el enlace de YouTube, TikTok o Instagram</span><b>Analizar</b></div>
+  <div class="tabs"><u>Cinta de hoy</u><span>Historial</span><span>Guardar en: Descargas</span></div>
+</header>
+<div class="next">
+  <i></i>
+  <div><b>Cómo afinar una guitarra en 2 minutos</b><small>YouTube · Guitarra Fácil · 2:14</small></div>
+  <div class="seg"><span class="on">Cara A · Video</span><span>Cara B · Audio</span></div>
+  <div class="sel">1080p</div>
+  <div class="go">Añadir a la cinta</div>
+</div>
+<main>
+  <section class="side">
+    <h2>Cara A <span>Video MP4 · 3 pistas</span></h2>
+    <div class="trk run"><span class="n">A1</span><div><b>Receta de tortilla de patatas en 60 segundos</b><small>TikTok · @cocinaconluis · 4,2 MB/s · quedan 9 s</small></div><span class="s">64 %</span><span class="t">1:02</span></div>
+    <div class="trk"><span class="n">A2</span><div><b>Rick Astley - Never Gonna Give You Up (Official Video)</b><small>YouTube · 1080p · Abrir · Ver en carpeta</small></div><span class="s">Lista</span><span class="t">3:33</span></div>
+    <div class="trk bad"><span class="n">A3</span><div><b>Directo del sábado</b><small>Instagram · Es privado o exige iniciar sesión · Reintentar</small></div><span class="s">Falló</span><span class="t">—</span></div>
+    <div class="trk pend"><span class="n">A4</span><div><b>Tu próximo video</b><small>Pega un enlace y elige Cara A</small></div><span class="s"></span><span class="t"></span></div>
+    <div class="tot"><span>Total Cara A</span><span>4:35</span></div>
+  </section>
+  <section class="side">
+    <h2>Cara B <span>Audio MP3 · 3 pistas</span></h2>
+    <div class="trk"><span class="n">B1</span><div><b>Me at the zoo</b><small>YouTube · jawed · Abrir · Ver en carpeta</small></div><span class="s">Lista</span><span class="t">0:19</span></div>
+    <div class="trk pend"><span class="n">B2</span><div><b>Atardecer en la playa de la Caleta</b><small>Instagram · @sur.fotos</small></div><span class="s">En cola</span><span class="t">0:27</span></div>
+    <div class="trk pend"><span class="n">B3</span><div><b>Concierto acústico completo en directo</b><small>YouTube · Sala Verde</small></div><span class="s">En cola</span><span class="t">42:10</span></div>
+    <div class="trk pend"><span class="n">B4</span><div><b>Tu próximo audio</b><small>Pega un enlace y elige Cara B</small></div><span class="s"></span><span class="t"></span></div>
+    <div class="tot"><span>Total Cara B</span><span>42:56</span></div>
+  </section>
+</main>
+</body>
+</html>

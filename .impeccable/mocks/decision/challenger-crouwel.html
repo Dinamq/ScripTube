@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>ScriptTube · Retícula a la vista</title>
+<link href="https://fonts.googleapis.com/css2?family=Funnel+Sans:wght@300;400;600;800&display=swap" rel="stylesheet">
+<style>
+  :root { --ink:#0b0b0c; --grid:#2a5bd7; --acc:#d4380c; --c:60px; }
+  * { box-sizing:border-box; margin:0; }
+  body { width:1440px; height:900px; overflow:hidden; color:var(--ink); font:15px/1.35 'Funnel Sans','Segoe UI',sans-serif; background:#fff;
+         background-image:linear-gradient(#2a5bd722 1px,transparent 1px),linear-gradient(90deg,#2a5bd722 1px,transparent 1px); background-size:var(--c) var(--c); }
+  .abs { position:absolute; }
+  .brand { left:60px; top:60px; width:300px; height:60px; font-weight:800; font-size:34px; line-height:60px; letter-spacing:-.03em; }
+  .nav { left:1020px; top:60px; width:360px; height:60px; display:grid; grid-template-columns:repeat(3,1fr); font-weight:600; line-height:60px; }
+  .nav b { background:var(--ink); color:#fff; text-align:center; } .nav span { text-align:center; }
+  .link { left:60px; top:180px; width:1320px; height:60px; display:grid; grid-template-columns:1fr 180px; border:2px solid var(--ink); background:#fff; }
+  .link span { padding:0 18px; line-height:56px; color:#5b5f66; font-size:17px; }
+  .link b { background:var(--ink); color:#fff; text-align:center; line-height:56px; font-size:17px; }
+  .big { left:60px; top:300px; width:480px; height:240px; background:var(--acc); color:#fff; padding:14px 22px; }
+  .big b { display:block; font-weight:800; font-size:176px; line-height:.86; letter-spacing:-.06em; font-variant-numeric:tabular-nums; }
+  .big span { font-weight:600; font-size:16px; }
+  .now { left:60px; top:540px; width:480px; height:120px; background:#fff; border:2px solid var(--ink); border-top:0; padding:16px 22px; }
+  .now b { font-size:21px; font-weight:600; display:block; line-height:1.15; } .now span { color:#5b5f66; }
+  .opts { left:60px; top:720px; width:480px; height:120px; display:grid; grid-template-columns:repeat(4,1fr); grid-template-rows:60px 60px; border:2px solid var(--ink); background:#fff; font-weight:600; }
+  .opts div { display:grid; place-items:center; border-right:1px solid var(--ink); border-bottom:1px solid var(--ink); }
+  .opts .on { background:var(--ink); color:#fff; } .opts .w2 { grid-column:span 2; }
+  .q { left:600px; top:300px; width:780px; }
+  .q h2 { height:60px; font-weight:800; font-size:30px; line-height:60px; letter-spacing:-.02em; display:flex; justify-content:space-between; }
+  .q h2 span { font-weight:400; font-size:15px; letter-spacing:0; }
+  .r { height:60px; display:grid; grid-template-columns:60px 300px 1fr 120px; background:#fff; border:1px solid var(--ink); margin-top:-1px; align-items:center; }
+  .r i { width:60px; height:58px; display:block; }
+  .r .tt { padding:0 14px; min-width:0; } .r .tt b { display:block; font-weight:600; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .r .tt span { font-size:13px; color:#5b5f66; }
+  .cells { display:grid; grid-template-columns:repeat(20,1fr); gap:2px; height:22px; padding-right:14px; }
+  .cells u { background:#2a5bd726; } .cells u.f { background:var(--ink); } .cells u.h { background:var(--acc); }
+  .r em { font-style:normal; font-weight:800; text-align:right; padding-right:14px; font-variant-numeric:tabular-nums; }
+  .act { background:#fff5f1; }
+</style>
+</head>
+<body>
+<div class="abs brand">ScriptTube</div>
+<div class="abs nav"><b>Descargar</b><span>Historial</span><span>Carpeta</span></div>
+<div class="abs link"><span>Pega aquí el enlace de YouTube, TikTok o Instagram</span><b>Analizar</b></div>
+<div class="abs big"><b>64</b><span>por ciento · 4,2 MB/s · quedan 9 s</span></div>
+<div class="abs now"><b>Receta de tortilla de patatas en 60 segundos</b><span>TikTok · @cocinaconluis · Video MP4 · La mejor disponible</span></div>
+<div class="abs opts"><div class="on w2">Video MP4</div><div class="w2">Audio MP3</div><div>Mejor</div><div class="on">1080p</div><div>720p</div><div>480p</div></div>
+<div class="abs q">
+  <h2>Cola de hoy <span>6 enlaces · 2 listos · 1 en curso · 2 en espera · 1 fallido</span></h2>
+  <div class="r act"><i style="background:#b8552f"></i><div class="tt"><b>Receta de tortilla de patatas en 60 segundos</b><span>TikTok · Video</span></div>
+    <div class="cells"><u class="f"></u><u class="f"></u><u class="f"></u><u class="f"></u><u class="f"></u><u class="f"></u><u class="f"></u><u class="f"></u><u class="f"></u><u class="f"></u><u class="f"></u><u class="f"></u><u class="h"></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u></div><em>64 %</em></div>
+  <div class="r"><i style="background:#c98a3d"></i><div class="tt"><b>Atardecer en la playa de la Caleta</b><span>Instagram · Audio</span></div>
+    <div class="cells"><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u></div><em>En cola</em></div>
+  <div class="r"><i style="background:#3d4a6b"></i><div class="tt"><b>Concierto acústico completo en directo</b><span>YouTube · Audio</span></div>
+    <div class="cells"><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u></div><em>En cola</em></div>
+  <div class="r"><i style="background:#5b3f6e"></i><div class="tt"><b>Rick Astley - Never Gonna Give You Up</b><span>YouTube · Video 1080p</span></div>
+    <div class="cells"><u class="f"></u><u class="f"></u><u class="f"></u><u class="f"></u><u class="f"></u><u class="f"></u><u class="f"></u><u class="f"></u><u class="f"></u><u class="f"></u><u class="f"></u><u class="f"></u><u class="f"></u><u class="f"></u><u class="f"></u><u class="f"></u><u class="f"></u><u class="f"></u><u class="f"></u><u class="f"></u></div><em>Listo</em></div>
+  <div class="r"><i style="background:#6c7a4a"></i><div class="tt"><b>Me at the zoo</b><span>YouTube · Audio</span></div>
+    <div class="cells"><u class="f"></u><u class="f"></u><u class="f"></u><u class="f"></u><u class="f"></u><u class="f"></u><u class="f"></u><u class="f"></u><u class="f"></u><u class="f"></u><u class="f"></u><u class="f"></u><u class="f"></u><u class="f"></u><u class="f"></u><u class="f"></u><u class="f"></u><u class="f"></u><u class="f"></u><u class="f"></u></div><em>Listo</em></div>
+  <div class="r"><i style="background:#4a4a4a"></i><div class="tt"><b>Directo del sábado</b><span>Instagram · Privado o exige sesión</span></div>
+    <div class="cells"><u class="h"></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u><u></u></div><em style="color:var(--acc)">Falló</em></div>
+</div>
+</body>
+</html>

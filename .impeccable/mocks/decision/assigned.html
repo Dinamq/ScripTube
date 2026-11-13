@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>ScriptTube · Videoclub</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
+<style>
+  :root { --shell:#17141c; --shell2:#221e29; --label:#f6f5f0; --ink:#17141c; --mute:#6b6675; --line:#dcd9d0;
+          --red:#d92d26; --orange:#f58a1f; --yellow:#f7c531; --teal:#1f8f8a; --sea:#39b6a8; --mintb:#9fe0cf; --ok:#1c8a4a; }
+  * { box-sizing:border-box; margin:0; }
+  body { width:1440px; height:900px; overflow:hidden; background:var(--shell); color:var(--label);
+         font:15px/1.4 Archivo, 'Segoe UI', sans-serif; }
+  .cond { font-stretch:68%; font-weight:800; text-transform:uppercase; letter-spacing:.02em; }
+  header { height:76px; display:flex; align-items:center; gap:28px; padding:0 28px; border-bottom:1px solid #35303f; }
+  .brand { display:flex; align-items:center; gap:12px; font-size:28px; }
+  .mark { width:34px; height:26px; border-radius:3px; background:linear-gradient(var(--red) 0 33%,var(--orange) 33% 66%,var(--yellow) 66%); }
+  .link { flex:1; display:flex; height:46px; background:var(--label); border-radius:6px; overflow:hidden; }
+  .link span { flex:1; padding:0 16px; color:var(--mute); line-height:46px; }
+  .link b { background:var(--red); color:#fff; padding:0 26px; line-height:46px; font-size:17px; }
+  .chip { display:flex; align-items:center; gap:8px; height:40px; padding:0 14px; border:1px solid #4a4456; border-radius:6px; color:#d9d5e2; }
+  main { display:grid; grid-template-columns:500px 1fr; gap:24px; padding:24px 28px; height:824px; }
+  .ficha { background:var(--label); color:var(--ink); border-radius:8px; overflow:hidden; display:flex; flex-direction:column; }
+  .band { height:14px; background:linear-gradient(var(--red) 0 33%,var(--orange) 33% 66%,var(--yellow) 66%); }
+  .pad { padding:22px 24px; display:flex; flex-direction:column; gap:16px; flex:1; }
+  .thumb { height:236px; border-radius:4px; background:#2e3a55; position:relative; }
+  .thumb i { position:absolute; right:10px; bottom:10px; background:var(--ink); color:#fff; font-style:normal; padding:2px 8px; border-radius:3px; font-size:13px; }
+  h1 { font-size:27px; line-height:1.12; font-weight:700; letter-spacing:-.01em; }
+  .meta { color:var(--mute); }
+  label { font-size:12px; color:var(--mute); display:block; margin-bottom:6px; }
+  .seg { display:grid; grid-template-columns:1fr 1fr; border:1.5px solid var(--ink); border-radius:6px; overflow:hidden; }
+  .seg div { padding:11px 14px; font-size:18px; }
+  .seg .on { background:var(--ink); color:var(--label); }
+  .seg small { display:block; font:400 12px/1.2 Archivo; font-stretch:100%; text-transform:none; letter-spacing:0; opacity:.75; }
+  .two { display:grid; grid-template-columns:150px 1fr; gap:12px; }
+  .field { height:42px; border:1.5px solid #b9b5ab; border-radius:6px; padding:0 12px; line-height:39px; background:#fff; }
+  .go { margin-top:auto; height:54px; border-radius:6px; background:var(--red); color:#fff; text-align:center; line-height:54px; font-size:22px; }
+  .shelf h2 { font-size:30px; display:flex; align-items:baseline; gap:14px; margin-bottom:14px; }
+  .shelf h2 span { font:400 14px Archivo; font-stretch:100%; text-transform:none; letter-spacing:0; color:#a8a2b6; }
+  .tape { display:grid; grid-template-columns:104px 112px 1fr 190px; height:92px; background:var(--label); color:var(--ink);
+          border-radius:6px; overflow:hidden; margin-bottom:10px; position:relative; }
+  .code { background:var(--ink); color:var(--label); padding:12px 14px; display:flex; flex-direction:column; justify-content:space-between; }
+  .code b { font-size:24px; line-height:1; }
+  .code span { font-size:13px; opacity:.8; font-variant-numeric:tabular-nums; }
+  .pic { margin:12px 0 18px 14px; border-radius:3px; }
+  .txt { padding:13px 16px 0; min-width:0; }
+  .txt b { display:block; font-size:17px; font-weight:650; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .txt span { color:var(--mute); font-size:13.5px; }
+  .st { padding:13px 18px 0 0; text-align:right; }
+  .st b { font-size:26px; line-height:1; display:block; font-variant-numeric:tabular-nums; }
+  .st span { font-size:13px; color:var(--mute); }
+  .st .okm { color:var(--ok); } .st .err { color:var(--red); } .st .wait { color:var(--mute); font-weight:500; }
+  .bar { position:absolute; left:104px; right:0; bottom:0; height:9px; background:#e4e1d8; }
+  .bar u { display:block; height:100%; }
+  .v u { background:linear-gradient(var(--red) 0 33%,var(--orange) 33% 66%,var(--yellow) 66%); }
+  .a u { background:linear-gradient(var(--teal) 0 33%,var(--sea) 33% 66%,var(--mintb) 66%); }
+  .foot { display:flex; justify-content:space-between; color:#a8a2b6; font-size:13.5px; margin-top:16px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand cond"><span class="mark"></span>ScriptTube</div>
+  <div class="link"><span>Pega aquí el enlace de YouTube, TikTok o Instagram</span><b class="cond">Analizar</b></div>
+  <div class="chip">Guardar en: Descargas</div>
+  <div class="chip">Historial</div>
+</header>
+<main>
+  <section class="ficha">
+    <div class="band"></div>
+    <div class="pad">
+      <div class="thumb"><i>2:14</i></div>
+      <div><h1>Cómo afinar una guitarra en 2 minutos</h1><p class="meta">YouTube · Guitarra Fácil</p></div>
+      <div><label>¿Qué quieres guardar?</label>
+        <div class="seg cond"><div class="on">Video<small>MP4 · imagen y sonido</small></div><div>Audio<small>MP3 · 192 kbps</small></div></div></div>
+      <div class="two">
+        <div><label>Calidad</label><div class="field">1080p</div></div>
+        <div><label>Nombre del archivo</label><div class="field">Cómo afinar una guitarra en 2 minutos</div></div>
+      </div>
+      <div class="go cond">Descargar video</div>
+    </div>
+  </section>
+  <section class="shelf">
+    <h2 class="cond">Estantería de hoy <span>5 cintas · 2 listas · 1 en curso</span></h2>
+    <div class="tape v"><div class="code cond"><b>Video</b><span>1:02 · MP4</span></div><div class="pic" style="background:#b8552f"></div>
+      <div class="txt"><b>Receta de tortilla de patatas en 60 segundos</b><span>TikTok · @cocinaconluis · La mejor disponible</span></div>
+      <div class="st"><b class="cond">64%</b><span>4,2 MB/s · quedan 9 s</span></div><div class="bar"><u style="width:64%"></u></div></div>
+    <div class="tape a"><div class="code cond"><b>Audio</b><span>0:27 · MP3</span></div><div class="pic" style="background:#c98a3d"></div>
+      <div class="txt"><b>Atardecer en la playa de la Caleta</b><span>Instagram · @sur.fotos · Reel</span></div>
+      <div class="st"><b class="cond wait">En cola</b><span>Siguiente</span></div><div class="bar"><u style="width:0"></u></div></div>
+    <div class="tape a"><div class="code cond"><b>Audio</b><span>42:10 · MP3</span></div><div class="pic" style="background:#3d4a6b"></div>
+      <div class="txt"><b>Concierto acústico completo en directo</b><span>YouTube · Sala Verde</span></div>
+      <div class="st"><b class="cond wait">En cola</b><span>Detrás de 1</span></div><div class="bar"><u style="width:0"></u></div></div>
+    <div class="tape v"><div class="code cond"><b>Video</b><span>3:33 · MP4</span></div><div class="pic" style="background:#5b3f6e"></div>
+      <div class="txt"><b>Rick Astley - Never Gonna Give You Up (Official Video) (4K Remaster)</b><span>YouTube · Rick Astley · 1080p</span></div>
+      <div class="st"><b class="cond okm">Lista</b><span>Abrir · Ver en carpeta</span></div><div class="bar"><u style="width:100%"></u></div></div>
+    <div class="tape a"><div class="code cond"><b>Audio</b><span>0:19 · MP3</span></div><div class="pic" style="background:#6c7a4a"></div>
+      <div class="txt"><b>Me at the zoo</b><span>YouTube · jawed</span></div>
+      <div class="st"><b class="cond okm">Lista</b><span>Abrir · Ver en carpeta</span></div><div class="bar"><u style="width:100%"></u></div></div>
+    <div class="tape v"><div class="code cond"><b>Video</b><span>— · MP4</span></div><div class="pic" style="background:#4a4a4a"></div>
+      <div class="txt"><b>Directo del sábado</b><span>Instagram · Este contenido es privado o exige iniciar sesión</span></div>
+      <div class="st"><b class="cond err">Falló</b><span>Reintentar · Quitar</span></div><div class="bar"><u style="width:0"></u></div></div>
+    <div class="foot"><span>Solo contenido público. Un video por enlace.</span><span>Motor conectado</span></div>
+  </section>
+</main>
+</body>
+</html>

@@ -1,0 +1,29 @@
+# Entornos virtuales
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# IDE
+.idea/
+
+# Descargas
+*.mp4
+*.mp3
+*.part
+*.ytdl
+.scripttube-*/
+
+# Dependencias y compilación
+node_modules/
+dist/
+release/
+backend-dist/
+backend-build/
+*.spec
+artifacts/
+
+# Caché local de Impeccable
+.impeccable/hook.cache.json

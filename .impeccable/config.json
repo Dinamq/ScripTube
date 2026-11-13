@@ -1,0 +1,89 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/assigned.html"
+        ],
+        "createdAt": "2026-11-13T15:52:55.513Z",
+        "reason": "agent: detector false positive in a throwaway decision sketch; fixed-height rows centre their text with align-items or line-height, so it is inset without padding"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/canon.html"
+        ],
+        "createdAt": "2026-11-13T15:52:55.823Z",
+        "reason": "agent: detector false positive in a throwaway decision sketch; fixed-height rows centre their text with align-items or line-height, so it is inset without padding"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/challenger-console.html"
+        ],
+        "createdAt": "2026-11-13T15:52:56.096Z",
+        "reason": "agent: detector false positive in a throwaway decision sketch; fixed-height rows centre their text with align-items or line-height, so it is inset without padding"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/challenger-crouwel.html"
+        ],
+        "createdAt": "2026-11-13T15:52:56.333Z",
+        "reason": "agent: detector false positive in a throwaway decision sketch; fixed-height rows centre their text with align-items or line-height, so it is inset without padding"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/challenger-jcard.html"
+        ],
+        "createdAt": "2026-11-13T15:52:56.584Z",
+        "reason": "agent: detector false positive in a throwaway decision sketch; fixed-height rows centre their text with align-items or line-height, so it is inset without padding"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/model-pick.html"
+        ],
+        "createdAt": "2026-11-13T15:52:56.853Z",
+        "reason": "agent: detector false positive in a throwaway decision sketch; fixed-height rows centre their text with align-items or line-height, so it is inset without padding"
+      },
+      {
+        "rule": "tight-leading",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/assigned.html"
+        ],
+        "createdAt": "2026-11-13T15:52:57.110Z",
+        "reason": "agent: detector false positive in a throwaway decision sketch; the body line-height is unitless 1.4 and inherits as a factor, the reported 21px is not what renders"
+      },
+      {
+        "rule": "tight-leading",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/challenger-jcard.html"
+        ],
+        "createdAt": "2026-11-13T15:52:57.355Z",
+        "reason": "agent: detector false positive in a throwaway decision sketch; the body line-height is unitless 1.4 and inherits as a factor, the reported 21px is not what renders"
+      },
+      {
+        "rule": "tight-leading",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/model-pick.html"
+        ],
+        "createdAt": "2026-11-13T15:52:57.597Z",
+        "reason": "agent: detector false positive in a throwaway decision sketch; the body line-height is unitless 1.4 and inherits as a factor, the reported 21px is not what renders"
+      }
+    ]
+  }
+}
