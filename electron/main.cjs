@@ -3,6 +3,9 @@ const { spawn, spawnSync } = require('node:child_process');
 const { randomBytes } = require('node:crypto');
 const path = require('node:path');
 
+// El historial y las preferencias viven en la carpeta que creó la versión con el nombre anterior.
+app.setPath('userData', path.join(app.getPath('appData'), 'scripttube'));
+
 let backend;
 let backendUrl;
 let window;
@@ -50,7 +53,7 @@ function startBackend() {
       clearTimeout(timeout);
       if (!backendUrl) reject(new Error(`No se pudo iniciar Python (${code}). ${diagnostics}`));
       else if (!quitting) {
-        dialog.showErrorBox('ScriptTube', 'El motor de descarga se ha detenido. Vuelve a abrir la aplicación.');
+        dialog.showErrorBox('ScripTube', 'El motor de descarga se ha detenido. Vuelve a abrir la aplicación.');
         app.quit();
       }
     });
@@ -85,7 +88,7 @@ else {
       });
       window = new BrowserWindow({
         width: 1280, height: 900, minWidth: 920, minHeight: 720,
-        title: 'ScriptTube', backgroundColor: '#0b1015', show: false,
+        title: 'ScripTube', backgroundColor: '#0b1015', show: false,
         autoHideMenuBar: true,
         webPreferences: { preload: path.join(__dirname, 'preload.cjs'), contextIsolation: true, nodeIntegration: false, sandbox: true },
       });
@@ -94,7 +97,7 @@ else {
       window.once('ready-to-show', () => window.show());
       await window.loadFile(path.join(__dirname, '..', 'dist', 'index.html'));
     } catch (error) {
-      dialog.showErrorBox('No se pudo abrir ScriptTube', error.message);
+      dialog.showErrorBox('No se pudo abrir ScripTube', error.message);
       app.quit();
     }
   });

@@ -5,7 +5,7 @@ primary_target: "src/main.jsx"
 related_targets: ["src/App.jsx","src/style.css"]
 ---
 
-# Ventana principal de ScriptTube
+# Ventana principal de ScripTube
 
 Alcance: la única ventana de la aplicación de escritorio (Electron, 920×720 mínimo, 1280×900 por defecto). Modo: Operate.
 

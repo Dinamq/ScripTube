@@ -46,7 +46,7 @@ Sin decidir: si la aplicación tendrá icono y logotipo propios (hoy no existe n
 
 ## Brand Commitments
 
-- Nombre: ScriptTube.
+- Nombre: ScripTube.
 - Sin compromisos visuales: el propietario pidió identidad propia y confirmó que la aplicación ya no debe parecerse a Tradezy ni conservar el grafito y menta anteriores.
 
 ## Evidence on Hand

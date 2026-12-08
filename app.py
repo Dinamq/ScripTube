@@ -1,4 +1,4 @@
-"""ScriptTube — Backend de descarga (Flask + yt-dlp).
+"""ScripTube — Backend de descarga (Flask + yt-dlp).
 
 Expone una API local para analizar URLs, descargar video/audio y consultar el
 progreso. La usa la aplicación de escritorio; solo escucha en 127.0.0.1.

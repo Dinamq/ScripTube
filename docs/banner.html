@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>ScripTube · banner</title>
+<style>
+  @font-face {
+    font-family: 'Archivo Variable';
+    src: url('../node_modules/@fontsource-variable/archivo/files/archivo-latin-wdth-normal.woff2') format('woff2-variations');
+    font-weight: 100 900;
+    font-stretch: 62% 125%;
+  }
+  :root { --shell:#17141c; --label:#f4f3f7; --ink:#17141c; --mute:#625d6d; --code:#2c2735;
+          --red:#d92d26; --orange:#f58a1f; --yellow:#f7c531; --teal:#1f8f8a; --sea:#39b6a8; --aqua:#9fe0cf; --done:#15723c; }
+  * { box-sizing:border-box; margin:0; }
+  body { width:1280px; height:400px; overflow:hidden; background:var(--shell); color:var(--label);
+         font:400 15px/1.4 'Archivo Variable', sans-serif; position:relative; }
+  .cond { font-stretch:68%; font-weight:800; text-transform:uppercase; letter-spacing:.02em; }
+  .stripes { background:linear-gradient(var(--red) 0 33.4%, var(--orange) 33.4% 66.7%, var(--yellow) 66.7%); }
+  .audio .stripes { background:linear-gradient(var(--teal) 0 33.4%, var(--sea) 33.4% 66.7%, var(--aqua) 66.7%); }
+  .left { position:absolute; left:72px; top:78px; width:560px; }
+  .mark { width:92px; height:70px; border-radius:6px; margin-bottom:26px; }
+  h1 { font-size:104px; line-height:.9; }
+  p { margin-top:22px; font-size:24px; line-height:1.35; color:#d9d5e2; max-width:30ch; }
+  .shelf { position:absolute; left:690px; top:78px; width:530px; display:grid; gap:12px; }
+  .tape { display:grid; grid-template-columns:92px 1fr auto; height:78px; background:var(--label); color:var(--ink);
+          border-radius:6px; overflow:hidden; position:relative; padding-bottom:8px; }
+  .code { background:var(--code); color:var(--label); padding:11px 12px; margin-bottom:-8px; display:flex; flex-direction:column; justify-content:space-between; }
+  .code b { font-size:22px; line-height:1; }
+  .code span { font-size:12px; color:#d9d5e2; }
+  .txt { padding:12px 14px 0; min-width:0; }
+  .txt b { display:block; font-size:16px; font-weight:650; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .txt span { font-size:13px; color:var(--mute); }
+  .st { padding:12px 16px 0 0; text-align:right; }
+  .st b { font-size:24px; line-height:1; }
+  .st svg { vertical-align:-2px; margin-right:6px; }
+  .st .ok { color:var(--done); } .st .wait { color:var(--mute); font-weight:600; }
+  .pct { font-stretch:68%; font-size:27px; font-weight:700; }
+  .band { position:absolute; left:92px; right:0; bottom:0; height:8px; background:#e9e7ee; }
+  .band i { display:block; height:100%; }
+  .foot { position:absolute; left:0; right:0; bottom:0; height:14px; }
+</style>
+</head>
+<body>
+  <div class="left">
+    <div class="mark stripes"></div>
+    <h1 class="cond">ScripTube</h1>
+    <p>Videos y audios de YouTube, TikTok e Instagram, guardados en tu equipo.</p>
+  </div>
+  <div class="shelf">
+    <div class="tape audio"><div class="code"><b class="cond">Audio</b><span>12:48 · MP3</span></div>
+      <div class="txt"><b>Ruta en bici por la sierra de Grazalema</b><span>YouTube · Pedalea Sur</span></div>
+      <div class="st"><b class="cond ok"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Lista</b></div>
+      <div class="band"><i class="stripes" style="width:100%"></i></div></div>
+    <div class="tape"><div class="code"><b class="cond">Video</b><span>1:02 · MP4</span></div>
+      <div class="txt"><b>Receta de tortilla de patatas en 60 segundos</b><span>TikTok · @cocinaconluis</span></div>
+      <div class="st"><span class="pct">64 %</span></div><div class="band"><i class="stripes" style="width:64%"></i></div></div>
+    <div class="tape audio"><div class="code"><b class="cond">Audio</b><span>0:27 · MP3</span></div>
+      <div class="txt"><b>Atardecer en la playa de la Caleta</b><span>Instagram · @sur.fotos</span></div>
+      <div class="st"><b class="cond wait">En cola</b></div><div class="band"><i style="width:0"></i></div></div>
+  </div>
+  <div class="foot stripes"></div>
+</body>
+</html>

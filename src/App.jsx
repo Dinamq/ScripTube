@@ -41,7 +41,7 @@ export default function App() {
       .then(setConfig)
       .catch((error) => {
         setEngineDown(true);
-        setNotice(`No se pudo conectar con el motor de descarga. Cierra y vuelve a abrir ScriptTube. (${error.message})`);
+        setNotice(`No se pudo conectar con el motor de descarga. Cierra y vuelve a abrir ScripTube. (${error.message})`);
       });
   }, []);
 

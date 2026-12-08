@@ -24,7 +24,7 @@ export function TopBar({
       <div className="topbar-inner">
         <h1 className="brand cond">
           <span className="brand-mark stripes" aria-hidden="true" />
-          ScriptTube
+          ScripTube
         </h1>
 
         <form className="linkbar label" onSubmit={submit}>

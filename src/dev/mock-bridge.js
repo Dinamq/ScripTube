@@ -190,5 +190,5 @@ if (params.has('historial')) {
 
 window.desktop = {
   request: (route, body) => routes[route](body),
-  chooseFolder: async () => 'D:\\Música y videos\\Guardados de ScriptTube',
+  chooseFolder: async () => 'D:\\Música y videos\\Guardados de ScripTube',
 };

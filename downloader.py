@@ -1,4 +1,4 @@
-"""Motor de descarga de ScriptTube (yt-dlp), común a todas las interfaces."""
+"""Motor de descarga de ScripTube (yt-dlp), común a todas las interfaces."""
 
 from __future__ import annotations
 
