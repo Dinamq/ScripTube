@@ -42,17 +42,18 @@ Aplicación de escritorio que hace todo el trabajo en el equipo del usuario: el 
 - La política de seguridad de contenido solo admite recursos propios: las tipografías y los iconos se empaquetan con la aplicación. Las miniaturas remotas por `https` sí se permiten.
 - El renderer no tiene acceso a Node.js; habla con el motor por un puente IPC limitado a seis rutas.
 
-Sin decidir: si la aplicación tendrá icono y logotipo propios (hoy no existe ningún recurso gráfico de marca).
+Icono y logotipo propios en `src/assets/logo.svg`; `npm run icons` genera los iconos de la ventana y del instalador.
 
 ## Brand Commitments
 
 - Nombre: ScripTube.
-- Sin compromisos visuales: el propietario pidió identidad propia y confirmó que la aplicación ya no debe parecerse a Tradezy ni conservar el grafito y menta anteriores.
+- Colores de YouTube (negro, blanco y rojo), pedidos por el propietario el 2026-12-10. No se usa el símbolo de YouTube ni nada que haga pasar la aplicación por un producto de YouTube.
+- La aplicación no debe parecerse a Tradezy ni conservar el grafito y menta anteriores.
 
 ## Evidence on Hand
 
 - No hay testimonios, cifras de uso, prensa ni capturas de marketing. No deben inventarse.
-- No hay logotipo, icono ni ilustraciones propias.
+- Logotipo propio: flecha de descarga sobre una barra de progreso roja (`src/assets/logo.svg`). No hay ilustraciones propias.
 - Contenido real disponible: los metadatos y miniaturas que devuelve el análisis de cada enlace.
 
 ## Product Principles

@@ -15,7 +15,8 @@
     "build": "vite build",
     "test:desktop": "npm run build && electron scripts/smoke.cjs",
     "test:python": ".venv\\Scripts\\python.exe -m unittest discover -s tests -t .",
-    "dist": "npm run build && .venv\\Scripts\\python.exe -m PyInstaller --noconfirm --clean --onedir --name scripttube-backend --distpath backend-dist --workpath backend-build --collect-all yt_dlp app.py && electron-builder --win nsis"
+    "dist": "npm run build && .venv\\Scripts\\python.exe -m PyInstaller --noconfirm --clean --onedir --name scripttube-backend --distpath backend-dist --workpath backend-build --collect-all yt_dlp app.py && electron-builder --win nsis",
+    "icons": "electron scripts/make-icons.cjs"
   },
   "dependencies": {
     "@fontsource-variable/archivo": "^5.3.0",
@@ -47,7 +48,8 @@
     ],
     "win": {
       "target": "nsis",
-      "artifactName": "ScripTube-Setup.${ext}"
+      "artifactName": "ScripTube-Setup.${ext}",
+      "icon": "build/icon.png"
     },
     "nsis": {
       "oneClick": false,

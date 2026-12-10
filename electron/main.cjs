@@ -88,7 +88,8 @@ else {
       });
       window = new BrowserWindow({
         width: 1280, height: 900, minWidth: 920, minHeight: 720,
-        title: 'ScripTube', backgroundColor: '#0b1015', show: false,
+        title: 'ScripTube', backgroundColor: '#0f0f0f', show: false,
+        icon: path.join(__dirname, 'icon.png'),
         autoHideMenuBar: true,
         webPreferences: { preload: path.join(__dirname, 'preload.cjs'), contextIsolation: true, nodeIntegration: false, sandbox: true },
       });

@@ -1,5 +1,6 @@
 import { ClipboardPaste, FolderInput, FolderOpen, LoaderCircle, Search, X } from 'lucide-react';
 import { folderName } from '../format.js';
+import logo from '../assets/logo.svg';
 
 export function TopBar({
   url,
@@ -23,7 +24,7 @@ export function TopBar({
     <header className="topbar">
       <div className="topbar-inner">
         <h1 className="brand cond">
-          <span className="brand-mark stripes" aria-hidden="true" />
+          <img className="brand-mark" src={logo} alt="" />
           ScripTube
         </h1>
 

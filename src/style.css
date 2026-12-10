@@ -1,37 +1,34 @@
-/* ScripTube — carcasa negra, etiquetas blancas y franjas impresas. */
+/* ScripTube — negro, blanco y rojo; la franja de cada etiqueta es su barra de progreso. */
 
 :root {
   color-scheme: dark;
 
-  --shell: #17141c;
-  --shell-raised: #221e29;
-  --shell-line: #35303f;
-  --shell-edge: #4a4456;
-  --on-shell: #f4f3f7;
-  --on-shell-soft: #d9d5e2;
-  --on-shell-mute: #a8a2b6;
+  --shell: #0f0f0f;
+  --shell-raised: #272727;
+  --shell-line: #303030;
+  --shell-edge: #3f3f3f;
+  --on-shell: #f1f1f1;
+  --on-shell-soft: #d0d0d0;
+  --on-shell-mute: #aaaaaa;
 
-  --label: #f4f3f7;
-  --label-sunk: #e9e7ee;
-  --label-line: #bbb7c4;
-  --ink: #17141c;
-  --ink-mute: #625d6d;
-  --tape-code: #2c2735;
+  --label: #ffffff;
+  --label-sunk: #f2f2f2;
+  --label-line: #cccccc;
+  --ink: #0f0f0f;
+  --ink-mute: #606060;
+  --tape-code: #272727;
 
-  --red: #d92d26;
-  --red-deep: #b9231d;
-  --orange: #f58a1f;
-  --yellow: #f7c531;
-  --teal: #1f8f8a;
-  --sea: #39b6a8;
-  --aqua: #9fe0cf;
+  /* El rojo puro no da contraste con texto blanco: los botones usan el oscuro. */
+  --red: #ff0033;
+  --red-action: #d9002b;
+  --red-action-hover: #b80024;
+  --red-on-shell: #ff4e45;
 
   --done: #15723c;
-  --failed: #c3241d;
+  --failed: #cc0000;
+  --ready: #2ba640;
 
-  --stripe-1: var(--red);
-  --stripe-2: var(--orange);
-  --stripe-3: var(--yellow);
+  --band: var(--red);
 
   --font: 'Archivo Variable', 'Segoe UI Variable Text', 'Segoe UI', sans-serif;
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
@@ -94,12 +91,12 @@ button:disabled {
 }
 
 ::selection {
-  background: var(--yellow);
-  color: var(--ink);
+  background: var(--red);
+  color: #ffffff;
 }
 
 :focus-visible {
-  outline: 2px solid var(--yellow);
+  outline: 2px solid var(--on-shell);
   outline-offset: 2px;
 }
 
@@ -156,18 +153,8 @@ button:disabled {
 
 .stripes {
   flex: none;
-  height: 14px;
-  background: linear-gradient(
-    var(--stripe-1) 0 33.4%,
-    var(--stripe-2) 33.4% 66.7%,
-    var(--stripe-3) 66.7%
-  );
-}
-
-.is-audio {
-  --stripe-1: var(--teal);
-  --stripe-2: var(--sea);
-  --stripe-3: var(--aqua);
+  height: 10px;
+  background: var(--band);
 }
 
 .spin {
@@ -219,8 +206,7 @@ button:disabled {
 
 .brand-mark {
   width: 34px;
-  height: 26px;
-  border-radius: 3px;
+  height: 34px;
 }
 
 .linkbar {
@@ -233,7 +219,7 @@ button:disabled {
 }
 
 .linkbar:has(input:focus-visible) {
-  outline: 2px solid var(--yellow);
+  outline: 2px solid var(--on-shell);
   outline-offset: 2px;
 }
 
@@ -278,14 +264,14 @@ button:disabled {
   gap: 8px;
   border: 0;
   padding: 0 24px;
-  background: var(--red);
+  background: var(--red-action);
   color: #fff;
   font-size: 17px;
   transition: background-color 0.15s;
 }
 
 .linkbar-go:hover:not(:disabled) {
-  background: var(--red-deep);
+  background: var(--red-action-hover);
 }
 
 .linkbar-go:disabled {
@@ -580,14 +566,14 @@ button:disabled {
   height: 54px;
   border: 0;
   border-radius: 6px;
-  background: var(--red);
+  background: var(--red-action);
   color: #fff;
   font-size: 22px;
   transition: background-color 0.15s, transform 0.15s var(--ease-out);
 }
 
 .go:hover:not(:disabled) {
-  background: var(--red-deep);
+  background: var(--red-action-hover);
 }
 
 .go:active:not(:disabled) {
@@ -744,7 +730,7 @@ button:disabled {
 
 .tab[aria-selected='true'] {
   color: var(--on-shell);
-  border-bottom-color: var(--yellow);
+  border-bottom-color: var(--red);
 }
 
 .tab-count {
@@ -782,8 +768,8 @@ button:disabled {
 }
 
 .ghost.is-danger {
-  border-color: var(--red);
-  color: #ff8d86;
+  border-color: var(--red-on-shell);
+  color: var(--red-on-shell);
 }
 
 .shelf-panel {
@@ -822,11 +808,11 @@ button:disabled {
 }
 
 .engine.is-ready svg {
-  color: var(--aqua);
+  color: var(--ready);
 }
 
 .engine.is-down {
-  color: #ff8d86;
+  color: var(--red-on-shell);
 }
 
 .slot {
@@ -1014,7 +1000,7 @@ button:disabled {
 }
 
 .row-btn.is-strong:hover {
-  background: #2f2a3a;
+  background: var(--shell-line);
 }
 
 .tape-band {
@@ -1031,11 +1017,7 @@ button:disabled {
   display: block;
   height: 100%;
   width: calc(var(--p) * 1%);
-  background: linear-gradient(
-    var(--stripe-1) 0 33.4%,
-    var(--stripe-2) 33.4% 66.7%,
-    var(--stripe-3) 66.7%
-  );
+  background: var(--band);
   transition: width 0.5s var(--ease-out);
 }
 

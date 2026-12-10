@@ -9,17 +9,17 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Dinamq/ScripTube/releases/latest"><img src="https://img.shields.io/github/v/release/Dinamq/ScripTube?style=flat-square&color=d92d26&label=versión" alt="Versión"></a>
-  <a href="https://github.com/Dinamq/ScripTube/releases"><img src="https://img.shields.io/github/downloads/Dinamq/ScripTube/total?style=flat-square&color=d92d26&label=descargas" alt="Descargas"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/Dinamq/ScripTube?style=flat-square&color=1f8f8a&label=licencia" alt="Licencia MIT"></a>
-  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-1f8f8a?style=flat-square" alt="Windows 10 y 11">
-  <img src="https://img.shields.io/badge/Electron-React-f58a1f?style=flat-square" alt="Electron y React">
-  <img src="https://img.shields.io/badge/Python-yt--dlp-f58a1f?style=flat-square" alt="Python y yt-dlp">
+  <a href="https://github.com/Dinamq/ScripTube/releases/latest"><img src="https://img.shields.io/github/v/release/Dinamq/ScripTube?style=flat-square&color=ff0033&label=versión" alt="Versión"></a>
+  <a href="https://github.com/Dinamq/ScripTube/releases"><img src="https://img.shields.io/github/downloads/Dinamq/ScripTube/total?style=flat-square&color=ff0033&label=descargas" alt="Descargas"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/Dinamq/ScripTube?style=flat-square&color=272727&label=licencia" alt="Licencia MIT"></a>
+  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-272727?style=flat-square" alt="Windows 10 y 11">
+  <img src="https://img.shields.io/badge/Electron-React-3f3f3f?style=flat-square" alt="Electron y React">
+  <img src="https://img.shields.io/badge/Python-yt--dlp-3f3f3f?style=flat-square" alt="Python y yt-dlp">
   <img src="https://img.shields.io/badge/idioma-ES-555?style=flat-square" alt="Español">
 </p>
 
 <p align="center">
-  <a href="https://github.com/Dinamq/ScripTube/releases/latest/download/ScripTube-Setup.exe"><img src="https://img.shields.io/badge/%E2%AC%87%20Descargar-ScripTube--Setup.exe-d92d26?style=for-the-badge" alt="Descargar ScripTube-Setup.exe"></a>
+  <a href="https://github.com/Dinamq/ScripTube/releases/latest/download/ScripTube-Setup.exe"><img src="https://img.shields.io/badge/%E2%AC%87%20Descargar-ScripTube--Setup.exe-d9002b?style=for-the-badge" alt="Descargar ScripTube-Setup.exe"></a>
 </p>
 
 <p align="center"><sub>
@@ -60,7 +60,7 @@ No hace falta instalar Python ni nada más: el instalador lleva todo lo necesari
 | 📋 **Pegar y listo** | Ctrl+V en cualquier parte de la ventana, o el botón *Pegar*, analiza el enlace al momento. |
 | 🎞️ **Video o audio** | Video MP4 con calidad *La mejor*, 1080p, 720p o 480p. Audio MP3 a 192 kbps. |
 | 🧾 **Cola de descargas** | Añade enlaces mientras otro se descarga. Cada fila muestra si está en cola, descargando, lista o con un problema. |
-| 📈 **Progreso real** | Porcentaje, velocidad y tiempo restante. La franja de color de cada fila es su barra de progreso. |
+| 📈 **Progreso real** | Porcentaje, velocidad y tiempo restante. La franja roja de cada fila es su barra de progreso. |
 | 🛡️ **Tus archivos, a salvo** | Si un archivo ya existe, ScripTube pregunta antes de reemplazarlo. Cancelar o un fallo nunca tocan lo que ya tenías. |
 | 🗂️ **Historial** | Las últimas 30 descargas, para abrirlas otro día o ver en qué carpeta están. |
 | 💬 **Errores claros** | «El video es privado», «La plataforma pide iniciar sesión»… en lugar de mensajes técnicos. |
@@ -96,6 +96,7 @@ npm run ui            # solo la interfaz, en el navegador, con un motor simulado
 npm run test:python   # pruebas del motor y de la API, sin red
 npm run test:desktop  # arranque de Electron, comunicación con Python y aislamiento
 npm run docs:images   # regenera el banner y las capturas de este README
+npm run icons         # genera los iconos de la app a partir de src/assets/logo.svg
 ```
 
 Para generar el instalador en `release/`:
@@ -116,6 +117,7 @@ npm run dist
 | `src/App.jsx` | Interfaz React: enlace, ficha del video, cola e historial |
 | `src/useDownloads.js` | La cola de descargas: turnos, progreso e historial |
 | `src/style.css` | El aspecto visual de la aplicación |
+| `src/assets/logo.svg` | El logotipo, del que salen el icono de la ventana y del instalador |
 | `src/dev/mock-bridge.js` | Motor simulado para `npm run ui`; no entra en el instalador |
 | `tests/` | Pruebas de Python sin conexión |
 | `PRODUCT.md` | Para quién es ScripTube y qué debe cumplir |

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>ScripTube</title>
+  <rect x="6" y="6" width="500" height="500" rx="110" fill="#ffffff" stroke="#d6d6d6" stroke-width="12"/>
+  <path d="M256 92v196M156 196l100 100 100-100" fill="none" stroke="#0f0f0f" stroke-width="72" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="100" y="380" width="312" height="44" rx="22" fill="#e5e5e5"/>
+  <rect x="100" y="380" width="208" height="44" rx="22" fill="#ff0033"/>
+</svg>
