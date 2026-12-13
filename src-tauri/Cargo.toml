@@ -1,0 +1,43 @@
+[package]
+name = "scriptube"
+version = "2.0.0"
+description = "Descarga videos y audios de YouTube, TikTok e Instagram en tu equipo"
+authors = ["Dinamq"]
+license = "MIT"
+repository = "https://github.com/Dinamq/ScripTube"
+edition = "2021"
+
+[lib]
+name = "scriptube_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-clipboard-manager = "2"
+tauri-plugin-dialog = "2"
+tauri-plugin-opener = "2"
+tauri-plugin-single-instance = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+ureq = { version = "2", features = ["json"] }
+url = "2"
+which = "7"
+zip = { version = "2", default-features = false, features = ["deflate"] }
+
+# La información de depuración completa hacía ocupar a `npm run dev` más de 6 GB.
+[profile.dev]
+debug = "line-tables-only"
+
+[profile.dev.package."*"]
+debug = false
+
+[profile.release]
+codegen-units = 1
+lto = true
+opt-level = "s"
+panic = "abort"
+strip = true

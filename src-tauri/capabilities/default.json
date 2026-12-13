@@ -1,0 +1,7 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "La ventana principal solo usa las órdenes propias de ScripTube.",
+  "windows": ["main"],
+  "permissions": ["core:default"]
+}

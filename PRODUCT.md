@@ -18,11 +18,11 @@ Convertir el enlace de un video público en un archivo local (video MP4 o audio 
 
 ## Positioning
 
-Aplicación de escritorio que hace todo el trabajo en el equipo del usuario: el motor (Python + yt-dlp) se instala con la aplicación y solo escucha en `127.0.0.1`. No hay cuentas, servidor propio ni servicio web intermedio. (Derivado del código y del README; no es un mensaje comercial confirmado.)
+Aplicación de escritorio que hace todo el trabajo en el equipo del usuario: el motor (Rust + yt-dlp) se instala con la aplicación y no abre ningún puerto. No hay cuentas, servidor propio ni servicio web intermedio. (Derivado del código y del README; no es un mensaje comercial confirmado.)
 
 ## Operating Context
 
-- Ventana de escritorio Electron en Windows, 1280×900 por defecto y 920×720 como mínimo.
+- Ventana de escritorio Tauri (WebView2) en Windows, 1280×900 por defecto y 920×720 como mínimo.
 - El usuario llega con un enlace copiado desde el navegador o desde la opción de compartir de la plataforma.
 - Los archivos acaban en una carpeta local, por defecto `Descargas`, que el usuario abre después desde el Explorador.
 - FFmpeg se instala aparte. Sin él no hay MP3 y los videos se eligen entre los que ya incluyen audio.
@@ -40,7 +40,7 @@ Aplicación de escritorio que hace todo el trabajo en el equipo del usuario: el 
 - Selector nativo de carpeta. Historial local de las últimas 30 descargas.
 - Interfaz en español.
 - La política de seguridad de contenido solo admite recursos propios: las tipografías y los iconos se empaquetan con la aplicación. Las miniaturas remotas por `https` sí se permiten.
-- El renderer no tiene acceso a Node.js; habla con el motor por un puente IPC limitado a seis rutas.
+- Arquitectura (desde 2026-12-12): Tauri. El motor es Rust y ejecuta yt-dlp.exe oficial, que se actualiza solo; la interfaz React habla con Rust por IPC, sin servidor ni puerto local.
 
 Icono y logotipo propios en `src/assets/logo.svg`; `npm run icons` genera los iconos de la ventana y del instalador.
 

@@ -1,8 +1,6 @@
-# Entornos virtuales
+# Python (versiones anteriores)
 .venv/
 venv/
-
-# Python
 __pycache__/
 *.pyc
 
@@ -20,10 +18,11 @@ __pycache__/
 node_modules/
 dist/
 release/
-backend-dist/
-backend-build/
-*.spec
 artifacts/
+src-tauri/target/
+src-tauri/gen/
+# yt-dlp se descarga y verifica con npm run yt-dlp; no se guarda en git.
+src-tauri/resources/yt-dlp/
 
 # Caché local de Impeccable
 .impeccable/hook.cache.json

@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { TriangleAlert, X } from 'lucide-react';
-import { api, chooseFolder } from './api.js';
+import { api, chooseFolder, readClipboard } from './api.js';
 import { parentFolder } from './format.js';
 import { isRunning, useDownloads } from './useDownloads.js';
 import { TopBar } from './components/TopBar.jsx';
@@ -98,7 +98,7 @@ export default function App() {
 
   const fromClipboard = useCallback(async () => {
     try {
-      const text = (await navigator.clipboard.readText()).trim();
+      const text = (await readClipboard()).trim();
       if (looksLikeLink(text)) {
         takeLink(text);
         return;

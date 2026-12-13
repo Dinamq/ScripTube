@@ -7,7 +7,7 @@ related_targets: ["src/App.jsx","src/style.css"]
 
 # Ventana principal de ScripTube
 
-Alcance: la única ventana de la aplicación de escritorio (Electron, 920×720 mínimo, 1280×900 por defecto). Modo: Operate.
+Alcance: la única ventana de la aplicación de escritorio (Tauri, 920×720 mínimo, 1280×900 por defecto). Modo: Operate.
 
 Público y tarea: público general que encadena varias descargas de video y audio en una sesión. Pega un enlace, revisa la ficha, elige formato y calidad, y lo manda a la cola; mientras baja, pega el siguiente.
 
